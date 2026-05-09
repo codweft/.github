@@ -25,16 +25,16 @@
 
 ## Why Codweft
 
+- **Your model keys, never ours.** Bring your own Kimi, Z.AI, or MiniMax key. Codweft writes it to your repo's GitHub Actions secrets at submit time and discards it server-side. You pay your model provider directly.
 - **GitHub App, not a bot account.** One install on your org. Granular permissions, no PATs, no shared service accounts to rotate.
-- **Comment-driven workflows.** `@codweft review`, `@codweft fix`, `@codweft implement`, `@codweft resolve conflicts` — every command is a tracked Actions run.
-- **Bring-your-own model keys.** Kimi, Z.AI, MiniMax. Provider routing built in. Keys are written through to your Actions secrets and discarded server-side.
+- **Comment-driven workflows.** `@codweft review`, `@codweft fix`, `@codweft implement`, `@codweft resolve conflicts`. Every command is a tracked Actions run.
 - **Reviewable setup.** Every install opens a pull request adding one router workflow. Read it, approve it, merge it.
 - **Open and verifiable.** The reusable workflows live in [`codweft/github-actions`](https://github.com/codweft/github-actions), pinned by tag.
 
 ## Repositories
 
-- **[`codweft/codweft`](https://github.com/codweft/codweft)** — Next.js control plane that powers <https://codweft.com>.
-- **[`codweft/github-actions`](https://github.com/codweft/github-actions)** — Reusable workflows that run when you comment `@codweft`.
+- **[`codweft/codweft`](https://github.com/codweft/codweft)** is the Next.js control plane that powers <https://codweft.com>.
+- **[`codweft/github-actions`](https://github.com/codweft/github-actions)** holds the reusable workflows that run when you comment `@codweft`.
 
 ## Get started
 
@@ -48,6 +48,6 @@
 | Command | Scope | What it does |
 | --- | --- | --- |
 | `@codweft review` | PR | LLM review pass with grouped, actionable comments. |
-| `@codweft fix` | Issue / PR | Diagnose and patch — opens a fix PR. |
+| `@codweft fix` | Issue / PR | Diagnose and patch, then open a fix PR. |
 | `@codweft implement` | Issue | From issue to draft PR; asks clarifying questions when needed. |
 | `@codweft resolve conflicts` | PR | Resolves merge conflicts on a stacked branch with documented decisions. |
